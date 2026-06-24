@@ -1,0 +1,8 @@
+# JupyterLite build requirements.
+# These versions are aligned with the current JupyterLite/Pyodide-kernel compatibility line.
+jupyterlite-core>=0.8,<0.9
+jupyterlite-pyodide-kernel>=0.8,<0.9
+jupyterlab>=4.6,<4.7
+notebook>=7.6,<7.7
+jupyterlab_widgets>=3.0,<4
+ipywidgets>=8.1,<9
